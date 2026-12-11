@@ -2,7 +2,7 @@
   description = "A Nixvim configuration";
 
   inputs = {
-    nixpkgs.url = "https://flakehub.com/f/NixOS/nixpkgs/*";
+    nixpkgs.url = "github:NixOS/nixpkgs?ref=nixos-26.11";
     # Not followed: nixvim pins nixpkgs to a specific revision for
     # version-compatibility checks, and warns against overriding it.
     nixvim.url = "github:nix-community/nixvim";

@@ -2,7 +2,8 @@
   description = "A Nixvim configuration";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs?ref=nixos-26.11";
+    nixfigs-pkgs.url = "github:shymega/nixfigs-pkgs";
+    nixpkgs.follows = "nixfigs-pkgs/nixpkgs";
     # Not followed: nixvim pins nixpkgs to a specific revision for
     # version-compatibility checks, and warns against overriding it.
     nixvim.url = "github:nix-community/nixvim";
